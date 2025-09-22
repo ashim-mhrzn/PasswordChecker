@@ -1,0 +1,8 @@
+tk
+zxcvbn
+qrcode
+pillow
+pyotp
+pytest
+bandit
+pip-audit
