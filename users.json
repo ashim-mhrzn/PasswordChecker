@@ -1,0 +1,34 @@
+{
+    "admin": {
+        "role": "admin",
+        "approved": true,
+        "password_hash": "e86f78a8a3caf0b60d8e74e5942aa6d86dc150cd3c03338aef25b7d2d7e3acc7",
+        "totp_secret": "W4T4V4QWZO5HBJZHOS43Z63SDKIXWG7Q"
+    },
+    "user": {
+        "role": "user",
+        "approved": true,
+        "password_hash": "3e7c19576488862816f13b512cacf3e4ba97dd97243ea0bd6a2ad1642d86ba72",
+        "totp_secret": "STKJNRFUM3AVZIE5SYJ7GFYIU2M6GBS5"
+    },
+    "ashim": {
+        "role": "user",
+        "approved": true,
+        "password_hash": "4a5b7dcef8e462ac7708aa4ba36d069bd20d78c9fea68be31cb4274f3c746596",
+        "totp_secret": "ZBGWCEDFOQUPLGBSPVMAHA6HLBGL32WG"
+    },
+    "biki": {
+        "role": "user",
+        "approved": true,
+        "locked": false,
+        "password_hash": "814141d1c60624e90ac0ef9be379964b10e85f9852c289497b3293e64aedefe7",
+        "totp_secret": "XOLN2KFIYMU5KZZIUOZGDOTWGBWJPP5N"
+    },
+    "sameer": {
+        "role": "user",
+        "approved": true,
+        "locked": false,
+        "password_hash": "b30dfe3a359c4dfbd77bc1baf9b28c6e7ba822da313b96e6593f52ea5184c001",
+        "totp_secret": "O7XOLMWTLYNDQULX4U43YJIZC535EGJC"
+    }
+}
